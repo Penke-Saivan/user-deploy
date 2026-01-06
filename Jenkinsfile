@@ -4,7 +4,7 @@
 properties([
   parameters([
     string(name: 'appVersion',   description: 'Enter Application version'),
-    choice(name: 'deploy_to', choices: ['dev', 'qa', 'prod'], description: 'Target environment')
+    choice(name: 'DEPLOY_TO', choices: ['dev', 'qa', 'prod'], description: 'Target environment')
   ])
 ])
 
@@ -12,7 +12,7 @@ properties([
 def configMap = [
   project    : "roboshop",
   component  : "user",
-  deploy_to: (params.deploy_to       ?: 'dev'),
+  DEPLOY_TO: (params.DEPLOY_TO       ?: 'dev'),
   appVersion : (params.appVersion)
 ]
 
