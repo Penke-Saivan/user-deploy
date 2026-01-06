@@ -1,0 +1,5 @@
+deployment:
+  imageRepo: 131676642204.dkr.ecr.us-east-1.amazonaws.com/roboshop/user
+  imageVersion: IMAGE_VERSION
+service:
+  servicePort: 8080 # default value
